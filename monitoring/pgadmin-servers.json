@@ -1,0 +1,14 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "TopSale",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "topsale",
+      "Username": "topsale",
+      "Password": "topsale",
+      "SSLMode": "prefer"
+    }
+  }
+}
